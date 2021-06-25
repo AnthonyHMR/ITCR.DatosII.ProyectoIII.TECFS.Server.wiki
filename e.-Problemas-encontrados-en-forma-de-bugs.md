@@ -1,0 +1,1 @@
+e. Problemas encontrados en forma de bugs
