@@ -1,0 +1,1 @@
+Detallar estructuras implementadas
