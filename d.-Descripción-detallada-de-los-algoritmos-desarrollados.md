@@ -20,4 +20,6 @@ Métodos: <br/>
 `createCodes()`: Se generan los códigos de huffman para el archivo de entrada.<br/>
 `saveEncodedFile()`: se guarda el archivo codificado.<br/>
 `saveDecodedFile()`: se guarda el archivo decodificado para obtener el original.<br/>
+`compress()`: comprime el archivo.<br/>
+`decompress()`: descomprime el archivo.<br/>
 
