@@ -1,0 +1,1 @@
+![[DC]image](https://github.com/AnthonyHMR/ITCR.DatosII.ProyectoIII.TECFS/blob/main/TECFS/Proyecto%202%20Datos%202.jpeg)
